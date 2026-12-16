@@ -11,6 +11,11 @@ authors:
     orcid: "https://orcid.org/0009-0009-9386-2526"
     affiliation: "Independent Researcher, Hartford, Connecticut, USA"
     email: ameenayishatu4@gmail.com
+doi: "10.5281/zenodo.25262211"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25262210"
+    description: "Concept DOI, resolves to the latest version"
 repository-code: "https://github.com/AYISHATUAMEEN/inspection-rd"
 preferred-citation:
   type: report
@@ -20,4 +25,7 @@ preferred-citation:
       given-names: Ayishatu
       orcid: "https://orcid.org/0009-0009-9386-2526"
   year: 2026
+  doi: "10.5281/zenodo.25262211"
+  publisher:
+    name: Zenodo
   notes: "Working paper"
