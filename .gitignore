@@ -3,3 +3,6 @@ __pycache__/
 .env
 data/input/*.csv
 data/input/*.gz
+paper/word/render/
+paper/word/*.png
+paper/word/inspection_rd_article_flat.tex
