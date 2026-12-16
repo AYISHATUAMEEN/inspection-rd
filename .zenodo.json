@@ -1,0 +1,44 @@
+{
+ "upload_type": "publication",
+ "publication_type": "workingpaper",
+ "title": "Do Inspection Thresholds Improve Housing Conditions? Regression Discontinuity Evidence from HUD's Physical Inspection Schedule",
+ "creators": [
+  {
+   "name": "Ameen, Ayishatu",
+   "affiliation": "Independent Researcher, Hartford, Connecticut, USA",
+   "orcid": "0009-0009-9386-2526"
+  }
+ ],
+ "description": "<p>HUD inspects assisted multifamily properties every three years if they score 90 or above, every two years if they score 80 to 89, and every year if they score below 80. I use these cutoffs in a pre-registered regression discontinuity design to ask whether a longer interval between inspections lowers a property's score at its next inspection. Among 54,915 inspections conducted between 2001 and 2005, crossing a cutoff lengthens the interval to the next inspection by about a year, but the next score changes by -0.66 points (95% CI -1.80 to 0.47) at 80 and -0.33 points (-1.23 to 0.56) at 90. Both estimates are small and statistically indistinguishable from zero, and the result is robust to bandwidth choice, bias-corrected inference, donut specifications and bounds for differential attrition. The primary estimates rule out declines larger than about 1.8 points at 80 and 1.2 points at 90; the donut estimate at 80, the registered headline there because of evidence of sorting, is less precise. A second registered analysis examines the excess of scores at exactly 59 under the National Standards for the Physical Inspection of Real Estate (NSPIRE). The excess (328 multifamily and 273 public housing inspections) matches the mass missing from scores 60 to 70, as the unit-threshold scoring rule predicts if it alone produces the excess. Under the earlier protocol, by contrast, scores show sorting just above the passing score and the 80 cutoff. A third registered analysis of HUD's decision to begin scoring affirmative requirements on 1 October 2026 awaits data.</p><p>This deposit contains the working paper (paper/inspection_rd_article.pdf, two-column; paper/inspection_rd.pdf, single-column), the pre-analysis plan registered on OSF Registries (docs/PAP.pdf), and the complete replication code, confirmatory output and generated tables. Input data: Assisted Housing Condition Panel v1.0 (doi:10.5281/zenodo.23200319), which is not redistributed here.</p>",
+ "license": "cc-by-4.0",
+ "access_right": "open",
+ "version": "1.0",
+ "keywords": [
+  "regression discontinuity",
+  "housing quality",
+  "physical inspection",
+  "HUD",
+  "assisted housing",
+  "multifamily housing",
+  "NSPIRE",
+  "REAC",
+  "bunching",
+  "pre-registration",
+  "regulatory enforcement"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.23200319",
+   "relation": "isDerivedFrom",
+   "resource_type": "dataset",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://osf.io/ab2es",
+   "relation": "references",
+   "resource_type": "other",
+   "scheme": "url"
+  }
+ ],
+ "notes": "Working paper; not peer reviewed. Code is MIT-licensed (see LICENSE); paper and documents are CC BY 4.0."
+}

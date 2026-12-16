@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Do Inspection Thresholds Improve Housing Conditions? Regression Discontinuity Evidence from HUD's Physical Inspection Schedule"
+version: "1.0"
+date-released: "2026-12-15"
+license: MIT
+authors:
+  - family-names: Ameen
+    given-names: Ayishatu
+    orcid: "https://orcid.org/0009-0009-9386-2526"
+    affiliation: "Independent Researcher, Hartford, Connecticut, USA"
+    email: ameenayishatu4@gmail.com
+repository-code: "https://github.com/AYISHATUAMEEN/inspection-rd"
+preferred-citation:
+  type: report
+  title: "Do Inspection Thresholds Improve Housing Conditions? Regression Discontinuity Evidence from HUD's Physical Inspection Schedule"
+  authors:
+    - family-names: Ameen
+      given-names: Ayishatu
+      orcid: "https://orcid.org/0009-0009-9386-2526"
+  year: 2026
+  notes: "Working paper"

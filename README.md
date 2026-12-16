@@ -1,6 +1,6 @@
 # Do Inspection Thresholds Improve Housing Conditions?
 
-**Status:** working paper draft, October 2026, awaiting author verification. Pre-analysis plan registered at https://osf.io/ab2es; confirmatory results in `output/`; paper in `paper/inspection_rd.pdf`.
+**Status:** working paper, version 1.0 (December 2026); archived on Zenodo. Pre-analysis plan registered at https://osf.io/ab2es; confirmatory results in `output/`; paper in `paper/inspection_rd.pdf`.
 
 HUD inspects assisted multifamily properties every three years if they score 90 or above, every two years at 80 to 89, and every year below 80. This project uses those cutoffs in a regression discontinuity design to estimate whether a longer inspection interval changes a property's next score, tests whether the mass of NSPIRE scores at exactly 59 is accounted for by the unit-threshold scoring rule, and pre-specifies an analysis of the 1 October 2026 change that began scoring affirmative requirements.
 
